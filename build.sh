@@ -14,7 +14,7 @@ export CLANG_BIN="${CLANG_TOOLCHAIN_DIR}/bin/clang"
 export KSU_NEXT_REF="32cfed953ae8f23ad826f365c36edb3fd56417f0"
 export KSU_SETUP_URL="https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/${KSU_NEXT_REF}/kernel/setup.sh"
 # NoMount v2.3.1
-export KSU_NEXT_REF="32cfed953ae8f23ad826f365c36edb3fd56417f0"
+export NOMOUNT_REF="cd1cc931bafe07aafa42a5836fcaef0175a9d05a"
 export NOMOUNT_SETUP_URL="https://raw.githubusercontent.com/maxsteeel/nomount/${NOMOUNT_REF}/kernel/setup.sh"
 
 export SUSFS_REF="c1d1da42b74771944207ec45aaceff9c57e84985"
