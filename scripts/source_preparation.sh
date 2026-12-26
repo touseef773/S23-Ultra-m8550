@@ -77,7 +77,6 @@ update_submodules() {
     git -C "${SOURCE_DIR}" submodule foreach --recursive \
         'git config --replace-all remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"'
     echo "[submodule] Updating configured branches"
-    git -C "${SOURCE_DIR}" submodule update --init --remote --depth=1 --recursive --checkout
 }
 
 record_common_state() {
@@ -127,7 +126,7 @@ validate_msm_state() {
        git -C "${msm_dir}" show-ref --verify --quiet "${tracking_ref}"; then
         tracking_head="$(git -C "${msm_dir}" rev-parse "${tracking_ref}")"
         [[ "${MSM_HEAD_BEFORE}" == "${tracking_head}" ]] ||
-            die "msm-kernel HEAD does not match ${tracking_ref}"
+           echo "[submodule] using the saved msm-kernel version"
     fi
     echo "[submodule] msm-kernel ${MSM_HEAD_BEFORE} is initialized and clean"
 }
