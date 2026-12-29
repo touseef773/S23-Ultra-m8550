@@ -11,10 +11,10 @@ export TOOLCHAIN_VERSION="r614150"
 export TOOLCHAIN_URL="https://github.com/GoRhanHee/samsung_sm8550_toolchain/releases/download/clang23-ndk26d/toolchain-clang23-ndk26d.tar.xz"
 export CLANG_TOOLCHAIN_DIR="${KERNEL_PLATFORM}/prebuilts/clang/host/linux-x86/clang-${TOOLCHAIN_VERSION}"
 export CLANG_BIN="${CLANG_TOOLCHAIN_DIR}/bin/clang"
-export KSU_NEXT_REF="32cfed953ae8f23ad826f365c36edb3fd56417f0"
+export KSU_NEXT_REF="5f62366c8d74fafea80c6911068fdc37b1cc7312"
 export KSU_SETUP_URL="https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/${KSU_NEXT_REF}/kernel/setup.sh"
 # NoMount v2.2.0
-export NOMOUNT_REF="cd1cc931bafe07aafa42a5836fcaef0175a9d05a"
+export NOMOUNT_REF="76dd549067e6b17eab588fd16cb88984cbe1f517"
 export NOMOUNT_SETUP_URL="https://raw.githubusercontent.com/maxsteeel/nomount/${NOMOUNT_REF}/kernel/setup.sh"
 
 export SUSFS_REF="0b5f96716cb2fc7b035dce2f06cb8a51e1b9b108"
