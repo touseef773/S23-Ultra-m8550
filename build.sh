@@ -128,7 +128,7 @@ export GKI_BUILD_CONFIG_FRAGMENT="${SOURCE_DIR}/prebuilts/gki_toolchain.config"
 
 export TZ="Asia/Seoul"
 export LC_ALL="C"
-export KBUILD_BUILD_USER="GoRhanHee"
+export KBUILD_BUILD_USER="t>ouseef"
 export KBUILD_BUILD_HOST="SM8550-Kernel"
 export KBUILD_BUILD_TIMESTAMP="$(date)"
 export KBUILD_BUILD_VERSION="1"
