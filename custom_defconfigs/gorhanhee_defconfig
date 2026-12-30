@@ -110,3 +110,6 @@ CONFIG_TMPFS_XATTR=y
 
 # Turn on RCU Lazy to save power
 # CONFIG_RCU_LAZY_DEFAULT_OFF is not set
+
+# Power-efficient workqueues
+CONFIG_WQ_POWER_EFFICIENT_DEFAULT=y
